@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tillbrook Windows (sample site)</title>
+<meta name="description" content="A sample site for a made-up window cleaning company. Tap the windows and see the price.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="sample">Sample site by Vivaan Shah. Tillbrook Windows, its prices and its dates are made up.</p>
+<main>
+<section class="scene" id="house">
+  <header class="wrap top"><a class="name" href="#house">Tillbrook Windows</a><nav aria-label="Main"><a href="#prices">Prices</a><a href="#day">Pick a day</a></nav></header>
+  <h1 class="wrap">Tap the windows you want washed.</h1>
+  <div class="home"><i class="chim"></i><div class="roof"></div><div class="wall"><div class="floor" id="up" role="group" aria-label="Upstairs windows"></div><div class="floor low" id="down" role="group" aria-label="Downstairs windows"></div></div></div>
+  <div class="lawn"><div class="wrap ground">
+    <div class="opts">
+      <fieldset><legend>Side</legend><div class="seg" id="sides"></div></fieldset>
+      <fieldset><legend>Wash</legend><div class="seg"><label><input type="radio" name="how" value="1" checked><span>Outside</span></label><label><input type="radio" name="how" value="2"><span>Inside too</span></label></div></fieldset>
+    </div>
+    <div class="sign"><p aria-live="polite"><strong id="total"></strong><span id="count"></span></p><a class="btn" href="#day">Pick a day</a></div>
+  </div></div>
+</section>
+<section class="wrap split" id="prices">
+  <div><h2>Every window has a price</h2><p class="lead" id="rule"></p></div>
+  <table><thead><tr><th scope="col">Window</th><th scope="col">Outside</th><th scope="col">Inside too</th></tr></thead><tbody id="rates"></tbody></table>
+</section>
+<section class="book" id="day"><div class="wrap split">
+  <div><h2>Pick a day</h2><p class="lead" id="sum"></p></div>
+  <form id="book">
+    <fieldset><legend>Day</legend><div id="days"></div></fieldset>
+    <fieldset class="times"><legend>Arrival</legend><div>
+      <label><input type="radio" name="time" value="8 to 10 am" checked><span>8 to 10 am</span></label>
+      <label><input type="radio" name="time" value="noon to 2 pm"><span>Noon to 2 pm</span></label></div></fieldset>
+    <button class="btn" id="ask">Ask for this visit</button>
+    <p id="done" role="status"></p>
+  </form>
+</div></section>
+</main>
+<footer class="wrap"><p>Tillbrook Windows is a made-up company. Site designed and built by Vivaan Shah, with AI tools.</p><a href="#house">Back to the house</a></footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
